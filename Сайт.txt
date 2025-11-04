@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Що таке хостинг?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+      margin: 40px;
+    }
+    header, footer {
+      background-color: #004aad;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      border-radius: 10px;
+    }
+    main {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      color: #004aad;
+    }
+    a {
+      color: #004aad;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Інформація про хостинг</h1>
+  </header>
+
+
+  <main>
+    <h2>Що таке хостинг?</h2>
+    <p>Хостинг — це послуга, яка дозволяє розмістити ваш сайт в Інтернеті. Провайдер хостингу зберігає файли сайту на сервері, щоб користувачі могли переглядати його через браузер.</p>
+
+
+    <h2>Види хостингів</h2>
+    <ul>
+      <li><strong>Віртуальний (Shared hosting)</strong> — сайт ділить сервер з іншими сайтами.</li>
+      <li><strong>VPS/VDS</strong> — окремий віртуальний сервер з власними ресурсами.</li>
+      <li><strong>Хмарний хостинг</strong> — ресурси беруться з кількох серверів одночасно.</li>
+      <li><strong>Виділений сервер</strong> — сервер повністю належить одному користувачу.</li>
+    </ul>
+
+
+    <h2>Популярні хостинг-провайдери</h2>
+    <ol>
+      <li><a href="https://www.ukraine.com.ua" target="_blank">Ukraine.com.ua</a></li>
+      <li><a href="https://cityhost.ua" target="_blank">CityHost.ua</a></li>
+      <li><a href="https://hostpro.ua" target="_blank">HostPro.ua</a></li>
+    </ol>
+
+
+    <p>Докладніше про хостинги можна дізнатися на <a href="https://dystosvita.org.ua" target="_blank">сайті Дистанційної освіти</a>.</p>
+  </main>
+
+
+  <footer>
+    <p>© 2025 | Створено для навчального завдання</p>
